@@ -190,7 +190,7 @@ Ubuntu's AppArmor profile for Podman containers stops gunicorn signalling its ow
 
 ## Requirements
 
-Requires Conn3x v0.6.9 or later and systemd on each host, with about 4 GB of memory (see [Memory](#memory)) and room for about 4 GB of images plus your data. Both images are built for amd64 and arm64. Each host needs to reach its package mirror and `ghcr.io`, and a PostgreSQL server. `conn3x init` fetches circuit-podman from GitHub.
+Requires Conn3x v0.28.0 or later and systemd on each host, with about 4 GB of memory (see [Memory](#memory)) and room for about 4 GB of images plus your data. Both images are built for amd64 and arm64. Each host needs to reach its package mirror and `ghcr.io`, and a PostgreSQL server. `conn3x init` fetches circuit-podman from GitHub.
 
 ## Tested on
 
